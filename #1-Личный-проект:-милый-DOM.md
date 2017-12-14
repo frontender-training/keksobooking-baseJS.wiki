@@ -45,27 +45,27 @@
              "Уютное бунгало далеко от моря", 
              "Неуютное бунгало по колено в воде". Значения не должны повторяться.
     <strong>"address"</strong>: строка, адрес предложения, представляет собой запись вида 
-"{{location.x}}, {{location.y}}"
+             "{{location.x}}, {{location.y}}"
     <strong>"price"</strong>: число, случайная цена от 1000 до 1 000 000
     <strong>"type"</strong>: строка с одним из трех фиксированных значений:
- flat, house или bungalo
+             flat, house или bungalo
     <strong>"rooms"</strong>: число, случайное количество комнат от 1 до 5
     <strong>"guests"</strong>: число, случайное количество гостей, которое можно разместить
     <strong>"checkin"</strong>: строка с одним из трех фиксированных значений:
- 12:00, 13:00 или 14:00,
+             12:00, 13:00 или 14:00,
     <strong>"checkout"</strong>: строка с одним из трех фиксированных значений:
- 12:00, 13:00 или 14:00
-    <strong>"features"</strong>: массив строк случайной длины из ниже предложенных: "wifi", "dishwasher",
- "parking", "washer", "elevator", "conditioner",
+             12:00, 13:00 или 14:00
+    <strong>"features"</strong>: массив строк случайной длины из ниже предложенных:
+            " wifi", "dishwasher", "parking", "washer", "elevator", "conditioner",
     <strong>"description"</strong>: пустая строка,
     <strong>"photos"</strong>: пустой массив
   },
 
   "location": {
     <strong>"x"</strong>: случайное число, координата x метки на карте в блоке 
-.tokyo__pin-map от 300 до 900,
+             .tokyo__pin-map от 300 до 900,
     <strong>"y"</strong>: случайное число, координата y метки на карте в блоке 
-.tokyo__pin-map от 100 до 500
+             .tokyo__pin-map от 100 до 500
   }
 }
 
